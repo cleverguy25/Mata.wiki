@@ -53,5 +53,6 @@ Or just use our helper method:
 #### Poco to DbCommand Parameters
 
 First initialize your command setting command text, command type, whatever you want.  Then to map parameters:
+
     // model is of type FooModel
     command.LoadParameters(model);
